@@ -26,6 +26,8 @@ curl -i \
     -X GET http://localhost:8000/animals/Whiskers
 ```
 
-## Run the example
+## Run the application
 
 ```bash
+uv run fastapi dev
+```

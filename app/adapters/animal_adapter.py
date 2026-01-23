@@ -5,8 +5,8 @@ from app.models.animal_model import AnimalUnion
 
 class AnimalDBAdapter:
     animals_db = [
-        {"type": "cat", "name": "Whiskers", "weight": 4.5, "owns": "Alice"},
-        {"type": "dog", "name": "Buddy", "weight": 20.0, "owner": "Bob"},
+        {"type": "cat", "age": 3, "name": "Whiskers", "weight": 4.5, "owns": "Alice"},
+        {"type": "dog", "age": 5, "name": "Buddy", "weight": 20.0, "owner": "Bob"},
     ]
 
     @classmethod

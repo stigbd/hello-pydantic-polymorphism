@@ -1,13 +1,16 @@
 from abc import ABC
 from typing import Annotated, Literal, Union
+from uuid import UUID, uuid4
 
 from pydantic import BaseModel, Field
 
 
 class Animal(BaseModel, ABC):
-    name: str
-    weight: float
+    id: UUID = Field(default_factory=uuid4)
     type: str
+    name: str
+    weight: Annotated[float, Field(gt=0)]
+    age: Annotated[int, Field(ge=0)]
 
 
 class Cat(Animal):
